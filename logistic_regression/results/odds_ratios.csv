@@ -1,0 +1,13 @@
+Feature,Odds Ratio
+Tubal_Ligation_History,0.315
+Oral_Contraceptive_History,0.424
+Hormone_Therapy_History,0.946
+Parity,1.0
+BMI,1.009
+Age,1.45
+Menopausal_Status,1.697
+Endometriosis_History,3.472
+Family_History,3.72
+Lynch_Syndrome_Status,9.923
+BRCA2_Status,11.869
+BRCA1_Status,14.898

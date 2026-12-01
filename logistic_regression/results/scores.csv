@@ -1,0 +1,4 @@
+Model,AUROC,PR-AUC,Brier Score
+Bayesian Network (Model 1),0.8296,0.8457,0.1696
+Logistic Regression,0.838,0.8508,0.164
+Logistic Regression (grouped inputs),0.8349,0.8491,0.1645

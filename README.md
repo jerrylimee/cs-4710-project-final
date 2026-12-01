@@ -1,3 +1,28 @@
+# Project file guide
+
+| Where | What it is |
+| --- | --- |
+| `data/oc_risk50k_single_dataset.csv` | Original dataset |
+| `data/processed/oc_risk50k_selected.csv` | Cleaned dataset used by the models (12 features) |
+| `exploration.py`, `exploration.ipynb` | Data exploration; the `.py` file creates the cleaned dataset |
+| `main.ipynb` | **Bayesian Networks:** Model 1 has results; Model 2 (learned structure) is unfinished |
+| `main.py` | Shorter script version of Model 1 (no scoring) |
+| `bayesian_network_calibration.png` | Calibration chart for Bayesian Network Model 1 |
+| `logistic_regression/logistic_regression.py` | **Logistic Regression:** all of the model code |
+| `logistic_regression/results/` | **Logistic Regression:** scores and charts |
+
+To run logistic regression:
+
+```
+python3 -m venv venv
+venv/bin/pip install pandas scikit-learn matplotlib
+venv/bin/python logistic_regression/logistic_regression.py
+```
+
+---
+
+# Project notes
+
 I actually think sticking with early prediction is the right decision. It gives your project a much cleaner research question, reduces the number of variables, and makes the comparison between Bayesian Networks much easier to interpret.
 
 More importantly, your professor's feedback is quite constructive. She's not asking you to change the fundamental project. She's asking you to make the experimental methodology more rigorous.
